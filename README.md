@@ -48,14 +48,14 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 </details>
 
 <details>
-<summary><b>Rove Miles Optimizer · what your miles are worth</b></summary>
+<summary><b>Rove Miles Optimizer · cheaper ways to fly</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove-map.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
+<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
 
-Compares flights, hotels and gift cards, then ranks them by how many cents you get for each airline mile.
+Built around two ways to fly for less: **synthetic routing** (two tickets that cost less than one) and **hidden city** (a cheaper, longer flight you leave at the stop). It then ranks your options by what each airline mile is worth.
 
-- **My part:** the gift card calculator and experiments with cheaper routings
+- **My part:** designed and drafted both routing ideas, and built the gift card calculator
 - **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
 
 [Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
