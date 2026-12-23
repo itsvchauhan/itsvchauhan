@@ -1,4 +1,4 @@
-<img src="goose.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
+<img src="goose-honk.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itsvchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -55,7 +55,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 
 Built around two ways to fly for less: **synthetic routing** (two tickets that cost less than one) and **hidden city** (a cheaper, longer flight you leave at the stop). It then ranks your options by what each airline mile is worth.
 
-- **My part:** designed and drafted both routing ideas, and built the gift card calculator
+- **My part:** designed and built both routing ideas, and built the gift card calculator
 - **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
 
 [Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
