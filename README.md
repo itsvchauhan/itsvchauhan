@@ -1,4 +1,4 @@
-<img src="header.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
+<img src="goose.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itsvchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -51,7 +51,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 <summary><b>Rove Miles Optimizer · what your miles are worth</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove.svg" alt="A 249 dollar fare for 12,500 miles works out to 1.99 cents a mile" width="100%"></a>
+<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove-map.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
 
 Compares flights, hotels and gift cards, then ranks them by how many cents you get for each airline mile.
 
