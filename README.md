@@ -1,9 +1,10 @@
 <img src="header.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
 
-<h3 align="center">
-I build things where computer science meets finance.<br>
-<a href="https://www.linkedin.com/in/itsvchauhan">LinkedIn</a> &nbsp;|&nbsp; <a href="https://devpost.com/vanshc-ca">Devpost</a>
-</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/itsvchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://devpost.com/vanshc-ca"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge" alt="Devpost"></a>
+  <a href="https://github.com/itsvchauhan"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge" alt="GitHub"></a>
+</p>
 
 ## About Me
 
@@ -95,9 +96,3 @@ A prototype that runs a short set of neurological checks right after a hit to th
 | **Blockchain** | ![Stellar](https://img.shields.io/badge/Stellar-3E3E3E?style=for-the-badge&logo=stellar&logoColor=white) ![Soroban](https://img.shields.io/badge/Soroban-5B3FD6?style=for-the-badge) |
 | **3D / Graphics** | ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white) ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-0A74C4?style=for-the-badge&logo=robloxstudio&logoColor=white) |
 | **Tools / DevOps** | ![Git](https://img.shields.io/badge/Git-D9411E?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D74C9?style=for-the-badge&logo=docker&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) |
-
-## Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/itsvchauhan)
-[![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge)](https://devpost.com/vanshc-ca)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge)](https://github.com/itsvchauhan)
