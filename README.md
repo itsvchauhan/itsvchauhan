@@ -8,10 +8,6 @@
 
 ## About Me
 
-I study computer science and finance at the **University of Waterloo**. I've been a finalist at two hackathons, once for a cross-border payments app and once for concussion-screening glasses.
-
-I'm looking for a **Spring/Summer 2027 co-op** in software or finance, and I'm always happy to talk about either.
-
 ## Projects
 
 Click a project to open it.
