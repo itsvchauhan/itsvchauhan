@@ -51,6 +51,21 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 </details>
 
 <details>
+<summary><b>Rove Miles Optimizer · what your miles are worth</b></summary>
+<br>
+
+<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove.svg" alt="A 249 dollar fare for 12,500 miles works out to 1.99 cents a mile" width="100%"></a>
+
+Compares flights, hotels and gift cards, then ranks them by how many cents you get for each airline mile.
+
+- **My part:** the gift card calculator and experiments with cheaper routings
+- **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
+
+[Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
+
+</details>
+
+<details>
 <summary><b>RapidGlasses · concussion screening prototype</b></summary>
 <br>
 
@@ -63,21 +78,6 @@ A prototype that runs a short set of neurological checks right after a hit to th
 - [Hack the 6ix 2026 finalist](https://devpost.com/software/rapidglass)
 
 [Read the full README](https://github.com/itsvchauhan/RapidGlasses#readme)
-
-</details>
-
-<details>
-<summary><b>Rove Miles Optimizer · what your miles are worth</b></summary>
-<br>
-
-<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove.svg" alt="A 249 dollar fare for 12,500 miles works out to 1.99 cents a mile" width="100%"></a>
-
-Compares flights, hotels and gift cards, then ranks them by how many cents you get for each airline mile.
-
-- **My part:** the gift card calculator and experiments with cheaper routings
-- **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
-
-[Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
 
 </details>
 
