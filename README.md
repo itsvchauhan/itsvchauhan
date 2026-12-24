@@ -20,7 +20,7 @@ Click a project to open it.
 
 Sending money abroad costs the most when cash gets converted at each end. Tandem matches people sending in opposite directions, pays the matched part locally, and sends only the rest across the border on Stellar.
 
-- **My part:** worked across the React front end and the FastAPI order system
+- **My part:** wrote the matching algorithms, and worked across the React front end and the FastAPI order system
 - **Built with:** React, Python, FastAPI, SQLite and a Rust smart contract
 - **Tested with:** 579 Python tests, plus 11 for the contract
 - Hackathon finalist
