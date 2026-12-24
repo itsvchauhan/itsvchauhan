@@ -1,4 +1,4 @@
-<img src="goose-honk.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
+<img src="animations/goose.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itsvchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -16,7 +16,7 @@ Click a project to open it.
 <summary><b>Tandem · cheaper cross-border transfers</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/tandem"><img src="projects/tandem.svg" alt="Coins travel from both countries and meet in the middle. 60 is paid locally on each side and only 40 crosses the border as USDC." width="100%"></a>
+<a href="https://github.com/itsvchauhan/tandem"><img src="animations/tandem.svg" alt="Coins travel from both countries and meet in the middle. 60 is paid locally on each side and only 40 crosses the border as USDC." width="100%"></a>
 
 Sending money abroad costs the most when cash gets converted at each end. Tandem matches people sending in opposite directions, pays the matched part locally, and sends only the rest across the border on Stellar.
 
@@ -33,7 +33,7 @@ Sending money abroad costs the most when cash gets converted at each end. Tandem
 <summary><b>Stock Portfolio Generator · a robo-advisor that builds two portfolios</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="projects/two-portfolios.svg" alt="Growth returned 149.7% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="100%"></a>
+<a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.7% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="100%"></a>
 
 Give it a list of stocks and it picks the best ones, sets the weights and builds two portfolios: Portfolio A for growth and Portfolio B for low risk.
 
@@ -52,7 +52,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 <summary><b>Rove Miles Optimizer · cheaper ways to fly</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="projects/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
+<a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="animations/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
 
 Built around two ways to fly for less: **synthetic routing** (two tickets that cost less than one) and **hidden city** (a cheaper, longer flight you leave at the stop). It then ranks your options by what each airline mile is worth.
 
@@ -67,7 +67,7 @@ Built around two ways to fly for less: **synthetic routing** (two tickets that c
 <summary><b>RapidGlasses · concussion screening prototype</b></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/RapidGlasses"><img src="projects/rapidglasses.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%"></a>
+<a href="https://github.com/itsvchauhan/RapidGlasses"><img src="animations/rapidglasses.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%"></a>
 
 A prototype that runs a short set of neurological checks right after a hit to the head, using a camera and spoken instructions.
 
@@ -81,7 +81,7 @@ A prototype that runs a short set of neurological checks right after a hit to th
 
 ## Tech Stack
 
-<img src="skills.svg" alt="A stock ticker of my skills" width="100%">
+<img src="animations/skills.svg" alt="A stock ticker of my skills" width="100%">
 
 | Category | Technologies |
 | --- | --- |
