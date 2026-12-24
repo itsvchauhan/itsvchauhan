@@ -20,10 +20,10 @@ Click a project to open it.
 
 Sending money abroad costs the most when cash gets converted at each end. Tandem matches people sending in opposite directions, pays the matched part locally, and sends only the rest across the border on Stellar.
 
-- **My part:** wrote the matching algorithms, and worked across the React front end and the FastAPI order system
+- **My part:** wrote the Python algorithms that match transfers between two and three countries, designed the Soroban contract, and connected the React front end to the SQL database
 - **Built with:** React, Python, FastAPI, SQLite and a Rust smart contract
 - **Tested with:** 579 Python tests, plus 11 for the contract
-- Hackathon finalist
+- **Top 8 of 60 teams**, Waterloo Velocity Blockchain Innovation Challenge
 
 [Try it live](https://tandem-c0xe.onrender.com/) · [Watch the demo](https://www.youtube.com/watch?v=CfVpqylcWQw) · [Read the full README](https://github.com/itsvchauhan/tandem#readme)
 
@@ -37,9 +37,9 @@ Sending money abroad costs the most when cash gets converted at each end. Tandem
 
 Give it a list of stocks and it picks the best ones, sets the weights and builds two portfolios: Portfolio A for growth and Portfolio B for low risk.
 
-- **Portfolio A, growth:** 149.7% over a three-year backtest, against 86.5% for the S&P 500
+- **Portfolio A, growth:** 149.7% over a three-year backtest (35.7% a year), against 86.5% for the S&P 500
 - **Portfolio B, low risk:** 0.65% daily volatility, against 0.99% for the S&P 500
-- **My part:** developed and built the high-growth strategy, and worked on the low-risk portfolio with my teammates
+- **My part:** designed the 6-factor growth score and 4-factor risk score, and wrote the algorithms that pick stocks, weight them and work out fees
 - **Built with:** Python, pandas and NumPy, in a team of three
 
 Backtests use the same three years the stocks were chosen from, so they don't predict future returns.
@@ -56,7 +56,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 
 Built around two ways to fly for less: **synthetic routing** (two tickets that cost less than one) and **hidden city** (a cheaper, longer flight you leave at the stop). It then ranks your options by what each airline mile is worth.
 
-- **My part:** designed and built both routing ideas, and built the gift card calculator
+- **My part:** engineered the algorithms that find and rank cheaper trips by combining separate flights, and pitched the project to Rove's President
 - **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
 
 [Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
@@ -73,7 +73,7 @@ A prototype that runs a short set of neurological checks right after a hit to th
 
 - **My part:** the report page clinicians would read
 - **Built with:** Python, Flask, OpenCV, MediaPipe and Node.js
-- [Hack the 6ix 2026 finalist](https://devpost.com/software/rapidglass)
+- **Top 8 of 120 teams**, [Hack the 6ix 2026](https://devpost.com/software/rapidglass)
 
 [Read the full README](https://github.com/itsvchauhan/RapidGlasses#readme)
 
