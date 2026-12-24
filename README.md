@@ -56,7 +56,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 
 Built around two ways to fly for less: **synthetic routing** (two tickets that cost less than one) and **hidden city** (a cheaper, longer flight you leave at the stop). It then ranks your options by what each airline mile is worth.
 
-- **My part:** engineered the algorithms that find and rank cheaper trips by combining separate flights, and pitched the project to Rove's President
+- **My part:** helped write the search and optimization algorithms for synthetic routing and hidden city, helped design the SQL database and wrote the code that talks to it, worked on the booking dashboard, and pitched the project to Rove's President
 - **Built with:** Python, Streamlit and SQLite, for the HUVTSP Rove internship
 
 [Read the full README](https://github.com/itsvchauhan/Rove-Miles-Optimizer#readme)
