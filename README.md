@@ -8,6 +8,10 @@
 
 ## About Me
 
+Hi, my name's Vansh and I'm majoring in computer science and finance at the University of Waterloo. I like building things where the two meet. So far that's included Tandem, a cheaper way to send money abroad (top 8 of 60 teams), a robo-advisor that builds investment portfolios, and flight search algorithms during my internship at Rove Miles. I also co-founded Smart Cents, which has taught financial literacy to over 1,000 students.
+
+I'm looking for a spring/summer 2027 co-op in software, quant or fintech.
+
 ## Projects
 
 Click a project to open it.
