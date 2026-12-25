@@ -17,7 +17,7 @@ Currently seeking a spring/summer 2027 co-op in software, quant or fintech.
 Click a project to open it.
 
 <details open>
-<summary><b>Tandem · cheaper cross-border transfers</b></summary>
+<summary><h3>Tandem · cheaper cross-border transfers</h3></summary>
 <br>
 
 <a href="https://github.com/itsvchauhan/tandem"><img src="animations/tandem.svg" alt="Coins travel from both countries and meet in the middle. 60 is paid locally on each side and only 40 crosses the border as USDC." width="100%"></a>
@@ -34,7 +34,7 @@ Sending money abroad costs the most when cash gets converted at each end. Tandem
 </details>
 
 <details>
-<summary><b>Stock Portfolio Generator · a robo-advisor that builds two portfolios</b></summary>
+<summary><h3>Stock Portfolio Generator · a robo-advisor that builds two portfolios</h3></summary>
 <br>
 
 <a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.7% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="100%"></a>
@@ -53,7 +53,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 </details>
 
 <details>
-<summary><b>Rove Miles Optimizer · cheaper ways to fly</b></summary>
+<summary><h3>Rove Miles Optimizer · cheaper ways to fly</h3></summary>
 <br>
 
 <a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="animations/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="100%"></a>
@@ -68,7 +68,7 @@ Built around two ways to fly for less: **synthetic routing** (two tickets that c
 </details>
 
 <details>
-<summary><b>RapidGlasses · concussion screening prototype</b></summary>
+<summary><h3>RapidGlasses · concussion screening prototype</h3></summary>
 <br>
 
 <a href="https://github.com/itsvchauhan/RapidGlasses"><img src="animations/rapidglasses.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%"></a>
