@@ -37,11 +37,11 @@ Sending money abroad costs the most when cash gets converted at each end. Tandem
 <summary><h3>Stock Portfolio Generator · a robo-advisor that builds two portfolios</h3></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.7% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="100%"></a>
+<a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.4% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="100%"></a>
 
 Give it a list of stocks and it picks the best ones, sets the weights and builds two portfolios: Portfolio A for growth and Portfolio B for low risk.
 
-- **Portfolio A, growth:** 149.7% over a three-year backtest (35.7% a year), against 86.5% for the S&P 500
+- **Portfolio A, growth:** 149.4% over a three-year backtest (35.6% a year), against 86.5% for the S&P 500
 - **Portfolio B, low risk:** 0.65% daily volatility, against 0.99% for the S&P 500
 - **My part:** designed the 6-factor growth score and 4-factor risk score, and wrote the algorithms that pick stocks, weight them and work out fees
 - **Built with:** Python, pandas and NumPy, in a team of three
