@@ -67,21 +67,6 @@ Built around two ways to fly for less: **synthetic routing** (two tickets that c
 
 </details>
 
-<details>
-<summary><h3>RapidGlasses · concussion screening prototype</h3></summary>
-<br>
-
-<a href="https://github.com/itsvchauhan/RapidGlasses"><img src="animations/rapidglasses.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%"></a>
-
-A prototype that runs a short set of neurological checks right after a hit to the head, using a camera and spoken instructions.
-
-- **My part:** the report page clinicians would read
-- **Built with:** Python, Flask, OpenCV, MediaPipe and Node.js
-- **Top 8 of 120 teams**, [Hack the 6ix 2026](https://devpost.com/software/rapidglass)
-
-[Read the full README](https://github.com/itsvchauhan/RapidGlasses#readme)
-
-</details>
 
 ## Tech Stack
 
