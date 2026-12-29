@@ -53,6 +53,22 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 </details>
 
 <details>
+<summary><h3>S&P 500 Bear Market Model · 12 bear markets, 12 curves</h3></summary>
+<br>
+
+<a href="https://github.com/itsvchauhan/sp500-bear-market-model"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="100%"></a>
+
+A study of the shape of 12 S&P 500 bear markets, from 1929 to 2022. I fitted a curve to each one, used calculus to find the peaks, steepest falls and bottoms, then tested whether those patterns could signal when a bear market ends.
+
+- **What I found:** the curves describe past bear markets well, but they don't predict new ones
+- **What I learned:** how to turn an idea into a signal, test it on data it hasn't seen and compare it with a simple baseline
+- **Built with:** Python, pandas, NumPy, Matplotlib and Jupyter, after a first version in Excel and Desmos
+
+[Read the full README](https://github.com/itsvchauhan/sp500-bear-market-model#readme) · [Open the notebook](https://github.com/itsvchauhan/sp500-bear-market-model/blob/main/bear_market_analysis.ipynb)
+
+</details>
+
+<details>
 <summary><h3>Rove Miles Optimizer · cheaper ways to fly</h3></summary>
 <br>
 
