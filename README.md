@@ -1,4 +1,4 @@
-<img src="animations/goose.svg" alt="A goose eats the name Vansh off a contribution grid and leaves a candlestick chart behind" width="100%">
+<img src="animations/banner.svg" alt="A contribution grid spells Vansh over a pink, purple and yellow sunset, then turns into a candlestick chart" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/itsvchauhan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
