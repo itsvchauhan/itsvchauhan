@@ -14,7 +14,18 @@ Currently seeking a spring/summer 2027 co-op in software, quant or fintech.
 
 ## Projects
 
-Click a project to open it.
+<p align="center">
+  <a href="https://github.com/itsvchauhan/tandem"><img src="animations/tandem.svg" alt="Coins travel from both countries and meet in the middle. 60 is paid locally on each side and only 40 crosses the border as USDC." width="48%" align="top"></a>
+  &nbsp;
+  <a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.4% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="48%" align="top"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="48%" align="top"></a>
+  &nbsp;
+  <a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="animations/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="48%" align="top"></a>
+</p>
+
+Click a banner to see the code, or a name below to read more.
 
 <details open>
 <summary><h3>Tandem · cheaper cross-border transfers</h3></summary>
