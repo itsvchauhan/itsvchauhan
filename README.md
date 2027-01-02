@@ -27,7 +27,7 @@ Currently seeking a spring/summer 2027 co-op in software, quant or fintech.
 
 Click a banner to see the code, or a name below to read more.
 
-<details open>
+<details>
 <summary><h3>Tandem · cheaper cross-border transfers</h3></summary>
 <br>
 
