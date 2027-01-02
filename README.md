@@ -20,7 +20,7 @@ Currently seeking a spring/summer 2027 co-op in software, quant or fintech.
   <a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.4% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="48%" align="top"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="48%" align="top"></a>
+  <a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/death-cross.svg" alt="A chart of the 1962 bear market, the strategy's best trade: it sold after the 50-day average fell below the 200-day, and bought back 19.5% lower" width="48%" align="top"></a>
   &nbsp;
   <a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="animations/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="48%" align="top"></a>
 </p>
@@ -67,7 +67,7 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 <summary><h3>S&P 500 Death Cross Trading Strategy</h3></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="100%"></a>
+<a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/death-cross.svg" alt="A chart of the 1962 bear market, the strategy's best trade: it sold after the 50-day average fell below the 200-day, and bought back 19.5% lower" width="100%"></a>
 
 Can you sell the S&P 500 at the start of a downturn and buy it back at the bottom? I tested this on 99 years of prices. My strategy sells at a **death cross**, when the 50-day average falls below the 200-day, then buys back on the day my model predicts the bottom, or when the 50-day average rises back above the 200-day, if that comes first.
 
