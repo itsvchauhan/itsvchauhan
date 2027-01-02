@@ -14,7 +14,18 @@ Currently seeking a spring/summer 2027 co-op in software, quant or fintech.
 
 ## Projects
 
-Click a project to open it.
+<p align="center">
+  <a href="https://github.com/itsvchauhan/tandem"><img src="animations/tandem.svg" alt="Coins travel from both countries and meet in the middle. 60 is paid locally on each side and only 40 crosses the border as USDC." width="48%" align="top"></a>
+  &nbsp;
+  <a href="https://github.com/itsvchauhan/Stock-Portfolio-Generator"><img src="animations/two-portfolios.svg" alt="Growth returned 149.4% against 86.5% for the S&P 500. Low risk had daily swings of 0.65% against 0.99%." width="48%" align="top"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="48%" align="top"></a>
+  &nbsp;
+  <a href="https://github.com/itsvchauhan/Rove-Miles-Optimizer"><img src="animations/rove-routes.svg" alt="A map checks flights from New York to nearby airports, then further out, picks the best route in gold, and a plane flies it to Los Angeles" width="48%" align="top"></a>
+</p>
+
+Click a banner to see the code, or a name below to read more.
 
 <details open>
 <summary><h3>Tandem · cheaper cross-border transfers</h3></summary>
@@ -53,18 +64,20 @@ Backtests use the same three years the stocks were chosen from, so they don't pr
 </details>
 
 <details>
-<summary><h3>S&P 500 Bear Market Model · 12 bear markets, 12 curves</h3></summary>
+<summary><h3>S&P 500 Death Cross Trading Strategy</h3></summary>
 <br>
 
-<a href="https://github.com/itsvchauhan/sp500-bear-market-model"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="100%"></a>
+<a href="https://github.com/itsvchauhan/sp500-death-cross-strategy"><img src="animations/bear-markets.svg" alt="The 50-day average of the S&P 500 in 12 bear markets from 1929 to 2022, each with its fitted curve" width="100%"></a>
 
-A study of the shape of 12 S&P 500 bear markets, from 1929 to 2022. I fitted a curve to each one, used calculus to find the peaks, steepest falls and bottoms, then tested whether those patterns could signal when a bear market ends.
+Can you sell the S&P 500 at the start of a downturn and buy it back at the bottom? I tested this on 99 years of prices. My strategy sells at a **death cross**, when the 50-day average falls below the 200-day, then buys back on the day my model predicts the bottom, or when the 50-day average rises back above the 200-day, if that comes first.
 
-- **What I found:** the curves describe past bear markets well, but they don't predict new ones
-- **What I learned:** how to turn an idea into a signal, test it on data it hasn't seen and compare it with a simple baseline
+- **Result:** 7.7% a year from 1947 to 2026, against 6.9% for trading only at the crosses and 8.0% for buy-and-hold
+- **How I built it:** compared four models that predict the bottom, fitted to 50 death crosses since 1929, and used the one with the smallest average miss
+- **How I tested it:** a 79-year backtest that counts trading costs and only uses data available at the time
+- **What I learned:** beating a simpler strategy isn't enough, because buy-and-hold still came out ahead
 - **Built with:** Python, pandas, NumPy, Matplotlib and Jupyter, after a first version in Excel and Desmos
 
-[Read the full README](https://github.com/itsvchauhan/sp500-bear-market-model#readme) · [Open the notebook](https://github.com/itsvchauhan/sp500-bear-market-model/blob/main/bear_market_analysis.ipynb)
+[Read the full README](https://github.com/itsvchauhan/sp500-death-cross-strategy#readme) · [Open the notebook](https://github.com/itsvchauhan/sp500-death-cross-strategy/blob/main/bear_market_analysis.ipynb)
 
 </details>
 
